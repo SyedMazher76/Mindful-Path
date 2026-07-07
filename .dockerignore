@@ -1,0 +1,6 @@
+node_modules/
+mindfulpath.db
+.git/
+*.log
+.DS_Store
+.env
